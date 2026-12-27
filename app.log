@@ -1,0 +1,8 @@
+10:00:01 INFO user ravi logged in
+10:00:05 ERROR database connection failed
+10:00:09 INFO user priya logged in
+10:00:15 WARNING disk space low
+10:00:20 ERROR database connection failed
+10:00:25 INFO user ravi logged out
+10:00:30 ERROR payment timeout
+10:00:35 INFO user priya logged out
