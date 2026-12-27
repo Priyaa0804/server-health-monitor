@@ -18,6 +18,3 @@ chmod u+x health.sh run-report.sh
 
 ## What I used
 Bash scripting, df, free, ps, grep, if/else, exit codes, output redirection
-
-## What I learned
-Write 2 or 3 sentences in your own words about what you learned building this.
